@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KisanSetu - Farmer Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">🌾</div>
+
+            <div>
+                <h2>KisanSetu</h2>
+
+                <span>Farmer Management Portal</span>
+            </div>
+        </div>
+
+        <nav>
+
+            <p class="menu-title">MAIN</p>
+
+            <a href="#" class="nav-link active">
+                <span>🏠</span>
+                Dashboard
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>👨‍🌾</span>
+                Farmers
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>🌱</span>
+                Crops
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>🚜</span>
+                Land Details
+            </a>
+
+            <p>class="menu-title">SERVICES</p>
+
+            <a href="#" class="nav-link">
+                <span>📄</span>
+                Documents
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>💰</span>
+                Schemes & Benefits
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>📊</span>
+                Reports
+            </a>
+
+            <p class="menu-title">SYSTEM</p>
+
+            <a href="#" class="nav-link">
+                <span>⚙️</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-user">
+
+            <div class="avatar">AD</div>
+
+            <div>
+                <strong>Administrator</strong>
+                <small>Department Officer</small>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="mobile-logo">
+                🌾 <strong>KisanSetu</strong>
+            </div>
+
+            <div class="search">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    placeholder="Search farmer by name, ID or village..."
+                >
+
+            </div>
+
+            <div class="top-right">
+
+                <button class="notification">
+                    🔔
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+                        AD
+                    </div>
+
+                    <div class="profile-text">
+                        <strong>Admin</strong>
+                        <span>Officer</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div>
+                    <p class="breadcrumb">Dashboard / Farmers</p>
+
+                    <h1>Farmer Management</h1>
+
+                    <p>
+                        Manage farmer information, land records and crop details.
+                    </p>
+                </div>
+
+                <button class="add-btn">
+                    + Add New Farmer
+                </button>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        👨‍🌾
+                    </div>
+
+                    <div>
+                        <span>Total Farmers</span>
+                        <h2>12,486</h2>
+                        <small>↑ 8.4% this year</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        🌾
+                    </div>
+
+                    <div>
+                        <span>Total Agricultural Land</span>
+                        <h2>48,920</h2>
+                        <small>Acres registered</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        🌱
+                    </div>
+
+                    <div>
+                        <span>Active Crops</span>
+                        <h2>26</h2>
+                        <small>Crop varieties</small>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        ✅
+                    </div>
+
+                    <div>
+                        <span>Verified Farmers</span>
+                        <h2>11,824</h2>
+                        <small>94.7% verified</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FARMER SECTION -->
+            <div class="farmer-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Registered Farmers</h2>
+                        <p>Farmer database and agricultural information</p>
+                    </div>
+
+                    <button class="filter-btn">
+                        ⚙ Filter
+                    </button>
+
+                </div>
+
+
+                <!-- FILTERS -->
+                <div class="filters">
+
+                    <div class="filter-search">
+                        🔍
+                        <input
+                            type="text"
+                            placeholder="Search farmers..."
+                        >
+                    </div>
+
+                    <select>
+                        <option>All Districts</option>
+                        <option>Raipur</option>
+                        <option>Durg</option>
+                        <option>Bilaspur</option>
+                        <option>Korba</option>
+                    </select>
+
+                    <select>
+                        <option>All Crops</option>
+                        <option>Rice</option>
+                        <option>Wheat</option>
+                        <option>Maize</option>
+                        <option>Vegetables</option>
+                    </select>
+
+                    <select>
+                        <option>Status</option>
+                        <option>Verified</option>
+                        <option>Pending</option>
+                    </select>
+
+                </div>
+
+
+                <!-- FARMER TABLE -->
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Farmer</th>
+                                <th>Farmer ID</th>
+                                <th>Location</th>
+                                <th>Land</th>
+                                <th>Main Crop</th>
+                                <th>Mobile</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <!-- FARMER 1 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="farmer-name">
+
+                                        <div class="farmer-avatar">
+                                            RK
+                                        </div>
+
+                                        <div>
+                                            <strong>Ramesh Kumar</strong>
+                                            <span>Registered Farmer</span>
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    <strong>FRM-100245</strong>
+                                </td>
+
+                                <td>
+                                    Raipur<br>
+                                    <small>Abhanpur</small>
+                                </td>
+
+                                <td>
+                                    4.5 Acres
+                                </td>
+
+                                <td>
+                                    Rice
+                                </td>
+
+                                <td>
+                                    +91 98XXXXXX21
+                                </td>
+
+                                <td>
+                                    <span class="status verified">
+                                        Verified
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- FARMER 2 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="farmer-name">
+
+                                        <div class="farmer-avatar">
+                                            SL
+                                        </div>
+
+                                        <div>
+                                            <strong>Suresh Lal</strong>
+                                            <span>Registered Farmer</span>
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    <strong>FRM-100246</strong>
+                                </td>
+
+                                <td>
+                                    Durg<br>
+                                    <small>Patan</small>
+                                </td>
+
+                                <td>
+                                    7.2 Acres
+                                </td>
+
+                                <td>
+                                    Wheat
+                                </td>
+
+                                <td>
+                                    +91 97XXXXXX54
+                                </td>
+
+                                <td>
+                                    <span class="status pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- FARMER 3 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="farmer-name">
+
+                                        <div class="farmer-avatar">
+                                            GM
+                                        </div>
+
+                                        <div>
+                                            <strong>Gopal Mishra</strong>
+                                            <span>Registered Farmer</span>
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    <strong>FRM-100247</strong>
+                                </td>
+
+                                <td>
+                                    Bilaspur<br>
+                                    <small>Takhatpur</small>
+                                </td>
+
+                                <td>
+                                    3.8 Acres
+                                </td>
+
+                                <td>
+                                    Maize
+                                </td>
+
+                                <td>
+                                    +91 96XXXXXX83
+                                </td>
+
+                                <td>
+                                    <span class="status verified">
+                                        Verified
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- FARMER 4 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="farmer-name">
+
+                                        <div class="farmer-avatar">
+                                            AS
+                                        </div>
+
+                                        <div>
+                                            <strong>Anil Sahu</strong>
+                                            <span>Registered Farmer</span>
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    <strong>FRM-100248</strong>
+                                </td>
+
+                                <td>
+                                    Korba<br>
+                                    <small>Katghora</small>
+                                </td>
+
+                                <td>
+                                    6.1 Acres
+                                </td>
+
+                                <td>
+                                    Vegetables
+                                </td>
+
+                                <td>
+                                    +91 95XXXXXX17
+                                </td>
+
+                                <td>
+                                    <span class="status verified">
+                                        Verified
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- PAGINATION -->
+
+                <div class="pagination">
+
+                    <span>
+                        Showing 1–4 of 12,486 farmers
+                    </span>
+
+                    <div>
+                        <button>‹</button>
+                        <button class="page-active">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>...</button>
+                        <button>3122</button>
+                        <button>›</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADDITIONAL INFORMATION -->
+
+            <div class="bottom-grid">
+
+                <div class="info-card">
+
+                    <div class="info-icon">
+                        📍
+                    </div>
+
+                    <div>
+                        <h3>District Coverage</h3>
+                        <p>
+                            Farmers registered across 28 districts
+                        </p>
+                    </div>
+
+                    <strong>28</strong>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <div class="info-icon">
+                        💧
+                    </div>
+
+                    <div>
+                        <h3>Irrigation Records</h3>
+                        <p>
+                            Farmers with irrigation information
+                        </p>
+                    </div>
+
+                    <strong>87%</strong>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <div class="info-icon">
+                        📑
+                    </div>
+
+                    <div>
+                        <h3>Documents Verified</h3>
+                        <p>
+                            Farmer documents successfully verified
+                        </p>
+                    </div>
+
+                    <strong>92%</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
